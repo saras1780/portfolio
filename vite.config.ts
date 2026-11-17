@@ -12,8 +12,11 @@ export default defineConfig({
             input: ['resources/css/app.css', 'resources/js/app.ts'],
             refresh: true,
             fonts: [
-                bunny('Instrument Sans', {
-                    weights: [400, 500, 600],
+                bunny('Vina Sans', {
+                    weights: [400],
+                }),
+                bunny('Roboto', {
+                    weights: [300, 400, 700],
                 }),
             ],
         }),

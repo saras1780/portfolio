@@ -1,4 +1,21 @@
 @import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@font-face {
+    font-family: 'Pincoya';
+    src: url('/fonts/pincoyablack.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Coolvetica';
+    src: url('/fonts/Coolvetica Rg.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
 
 @import 'tw-animate-css';
 
@@ -6,6 +23,19 @@
 @source '../../storage/framework/views/*.php';
 
 @custom-variant dark (&:is(.dark *));
+
+@theme {
+    /* Vos couleurs Néo-Brutalistes */
+    --color-brutal-dark: #161513;
+    --color-brutal-light: #FBFCFF;
+    --color-brutal-red: #AA5042;
+    --color-brutal-yellow: #E0A458;
+    --color-brutal-teal: #429EA6;
+
+    /* Vos polices */
+    --font-vina: 'Vina Sans', sans-serif;
+    --font-roboto: 'Roboto', sans-serif;
+}
 
 @theme inline {
     --font-sans:
@@ -169,4 +199,8 @@
     body {
         @apply bg-background text-foreground;
     }
+}
+
+html {
+    scroll-behavior: smooth;
 }

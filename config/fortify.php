@@ -73,7 +73,7 @@ return [
     |
     */
 
-    'home' => '/dashboard',
+    'home' => '/admin/projets',
 
     /*
     |--------------------------------------------------------------------------
@@ -161,15 +161,13 @@ return [
     */
 
     'features' => [
-        Features::registration(),
+        // Features::registration(), // Inscription fermée
         Features::resetPasswords(),
         Features::emailVerification(),
+        Features::updateProfileInformation(),
+        Features::updatePasswords(),
         Features::twoFactorAuthentication([
             'confirm' => true,
-            'confirmPassword' => true,
-            // 'window' => 0
-        ]),
-        Features::passkeys([
             'confirmPassword' => true,
         ]),
     ],
